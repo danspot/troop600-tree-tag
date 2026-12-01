@@ -89,6 +89,7 @@ figcaption span{font-size:.8rem;color:var(--muted);margin-top:4px}
 .help summary{font-size:.97rem}
 .help p{color:var(--muted);padding:0 0 20px;font-size:.95rem}
 .help a{overflow-wrap:anywhere}
+.help .help-contact{grid-column:2;margin-top:20px;padding:18px 20px;background:#e9f1e2;border-radius:8px}
 .site-footer{display:flex;justify-content:space-between;gap:20px;padding-block:25px 36px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 .site-footer span span{margin:0 9px;color:#78917d}
 .site-footer a{font-weight:650}
