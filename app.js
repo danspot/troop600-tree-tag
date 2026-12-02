@@ -1,7 +1,8 @@
 // Keep both guides readable without JavaScript; enhance them into keyboard-accessible tabs.
 const picker = document.querySelector('.phone-picker');
 const tabs = [...picker.querySelectorAll('.phone-tab')];
-const panels = tabs.map(tab => document.querySelector(tab.getAttribute('href')));
+const panels = tabs.map(tab => document.getElementById(tab.dataset.panel));
+picker.hidden = false;
 picker.setAttribute('role', 'tablist');
 tabs.forEach((tab, index) => {
   tab.setAttribute('role', 'tab');
@@ -32,7 +33,6 @@ tabs.forEach((tab, index) => {
   tab.addEventListener('click', event => {
     event.preventDefault();
     selectPhone(index);
-    history.replaceState(null, '', tab.getAttribute('href'));
   });
   tab.addEventListener('keydown', event => {
     let next;
@@ -42,7 +42,6 @@ tabs.forEach((tab, index) => {
     else return;
     event.preventDefault();
     selectPhone(next, true);
-    history.replaceState(null, '', tabs[next].getAttribute('href'));
   });
 });
 window.addEventListener('hashchange', () => {
