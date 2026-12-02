@@ -43,7 +43,8 @@ h1{font-size:clamp(2.8rem,5.4vw,4.5rem);font-weight:750;letter-spacing:-.055em;l
 .section-heading .eyebrow{color:#5a6d5f;margin-bottom:10px}
 .section-heading h2{font-size:clamp(1.7rem,3vw,2.15rem);letter-spacing:-.04em}
 .section-heading>p{font-size:.95rem;color:var(--muted);padding-bottom:3px}
-.setup-note{display:flex;align-items:center;gap:10px;font-size:.95rem;margin-bottom:24px}
+.setup-note{display:flex;align-items:flex-start;gap:10px;font-size:1rem;margin-bottom:24px;padding:18px 20px;background:#e9f1e2;border:1px solid #d4e1cb;border-radius:10px}
+.setup-note a{overflow-wrap:anywhere}
 .setup-note svg{flex-shrink:0;width:21px;height:21px}
 .phone-picker{display:flex;gap:8px;margin-bottom:0;padding:6px;background:#e6ece6;border-radius:12px 12px 0 0;border:1px solid var(--line);border-bottom:0}
 .phone-tab{display:flex;align-items:center;justify-content:center;gap:9px;flex:1;min-height:54px;padding:12px 18px;border-radius:7px;text-decoration:none;font-size:1.05rem;font-weight:700}
